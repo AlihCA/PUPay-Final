@@ -194,6 +194,7 @@ http://localhost:5173
 ```bash
 cd server
 npm install
+npm install nodemailer
 npm run dev
 ```
 
